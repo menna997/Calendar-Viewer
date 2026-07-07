@@ -53,7 +53,7 @@ A responsive Calendar Viewer built with **HTML, SCSS, and JavaScript**.
 1. Clone the repository
 
 ```bash
-git clone 
+git clone  https://github.com/menna997/Calendar-Viewer.git
 ```
 
 2. Open the project folder.
